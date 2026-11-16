@@ -1,4 +1,4 @@
-Guys, I’m today with great proposal and idea.
+Guys, I’m today with proposal and idea.
 
 Albert said yesterday that there was no concrete proposal. 
 So I am now making a concrete proposal!
