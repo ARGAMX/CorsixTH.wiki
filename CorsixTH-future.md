@@ -3,7 +3,7 @@ Guys, I’m today with proposal and idea.
 Albert said yesterday that there was no concrete proposal. 
 So I am now making a concrete proposal!
 
-Long story short: Why don’t we take under ours’s wing CorsixTH AI development, instead of shying away and pretending it’s not for us?
+**Long story short**: Why don’t we take under ours’s wing CorsixTH AI development, instead of shying away and pretending it’s not for us?
 
 Yes, yes, I can already sense your indignation. I understand.
 
