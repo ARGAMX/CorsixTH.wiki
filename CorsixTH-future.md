@@ -11,9 +11,9 @@ Let me explain everything in more detail.
 
 But let’s consider this:
 
-Firstly, we’ve always seemed to struggle with a lack of resources and manpower for the project. We have a list of "unimplemented features," and a large portion of that list has sat untouched for years—and will continue to sit there for many more if we just drift along and do not making decisions.
+**Firstly**, we’ve always seemed to struggle with a lack of resources and manpower for the project. We have a list of "unimplemented features," and a large portion of that list has sat untouched for years—and will continue to sit there for many more if we just drift along and do not making decisions.
 
-Secondly, a growing number of AI enthusiasts are now stepping forward—taking the initiative, showing up, offering ideas, and even submitting pull requests. This is an truly act of generosity on their part. Yet, we aren’t exactly eager to accept these help and contributions; in fact, we try to distance ourselves from such enthusiasts. And if they do try to contribute, we scrutinize their work with double the rigor, imposing even stricter requirements—all because, well, it’s AI! With a preconceived negative attitude toward AI.
+**Secondly**, a growing number of AI enthusiasts are now stepping forward—taking the initiative, showing up, offering ideas, and even submitting pull requests. This is an truly act of generosity on their part. Yet, we aren’t exactly eager to accept these help and contributions; in fact, we try to distance ourselves from such enthusiasts. And if they do try to contribute, we scrutinize their work with double the rigor, imposing even stricter requirements—all because, well, it’s AI! With a preconceived negative attitude toward AI.
 
 It’s a strange situation. We spent years waiting for help, and now that it’s finally arrived, we turn up our noses, dissatisfied with the quality. It’s a paradox.
 
@@ -21,7 +21,7 @@ It starts to look like an exclusive club for the chosen few—an elite circle of
 
 To truly understand what that feels like, we’d have to be the one standing outside the gates. But since we’re on the inside, how could we possibly sense it? We can’t.
 
-Thirdly, what if we look toward the future—say, 10 or 20 years from now? I don’t know what will become of this project, but I have a feeling that, as "old-school" programmers, we will eventually lose our relevance—specifically in our capacity as directly writers of code. Yes, our knowledge will remain valuable. However, I am not sure we will continue writing code by hand to the same extent. Those who stop writing code manually—letting AI handle it instead—will pull ahead. The ones who get ahead will be more as AI ​​operators and managers. Meanwhile, those who persist in writing code only by hand will be left behind. Instead, "old-school" programmers will be useful as high-level project architects rather than mere coders. This knowledge and experience will stay with us forever.
+**Thirdly**, what if we look toward the future—say, 10 or 20 years from now? I don’t know what will become of this project, but I have a feeling that, as "old-school" programmers, we will eventually lose our relevance—specifically in our capacity as directly writers of code. Yes, our knowledge will remain valuable. However, I am not sure we will continue writing code by hand to the same extent. Those who stop writing code manually—letting AI handle it instead—will pull ahead. The ones who get ahead will be more as AI ​​operators and managers. Meanwhile, those who persist in writing code only by hand will be left behind. Instead, "old-school" programmers will be useful as high-level project architects rather than mere coders. This knowledge and experience will stay with us forever.
 
 Here is how I see it: the future is already arriving. It’s already here—knocking at the door. Everything is changing very rapidly. If we try to avoid all of this, we might eventually find that we’ve become completely alienated from the present.
 
@@ -38,7 +38,7 @@ What would be a wise decision for a well-balanced, modern project?
 Releases: A logical question arises: how would we handle releases, and what would they look like?
 Looks like then we would need releases for our main "veteran" repository, as well as separate releases for the AI-friendly repository. Bringing AI development under our umbrella means taking over for AI releases, too. Otherwise, if AI-based releases were to happen outside our GitHub organization and outside our Discord, they would have no reach—who would even know about them, or how? In that case, the point of an AI-focused repository—or any kind of consolidation—is lost.
 
-This is how I see the outcome:
+### This is how I see the outcome:
 
 1. The "old school" crowd—can keep doing exactly what they’re doing. Win!
 2. The main upstream repository, with its strict rules and more carefully written code, remains unchanged. Win!
