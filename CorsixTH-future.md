@@ -56,6 +56,7 @@ In what aspects might I be wrong?
 
 It’s hard to say, for now, how exactly this should work down to the finest detail.
 
-But that the real question is: 
+But that the real question is:
+
 **Are we interested in this** or **not and we will simply decide nothing and carry on just as before?**
 
