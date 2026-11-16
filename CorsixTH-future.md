@@ -44,7 +44,7 @@ What would be a wise decision for a well-balanced, modern project?
 A logical question arises: how would we handle releases, and what would they look like?
 Looks like then we would need releases for our main "veteran" repository, as well as separate releases for the AI-friendly repository. Bringing AI development under our umbrella means taking over for AI releases, too. Otherwise, if AI-based releases were to happen outside our GitHub organization and outside our Discord, they would have no reach—who would even know about them, or how? In that case, the point of an AI-focused repository—or any kind of consolidation from my point of view—is lost.
 
-### This is how I see the outcome:
+### Outcome:
 
 1. The "old school" crowd—can keep doing exactly what they’re doing. Win!
 2. The main upstream repository, with its strict rules and more carefully written code, remains unchanged. Win!
