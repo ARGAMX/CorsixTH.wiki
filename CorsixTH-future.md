@@ -29,6 +29,8 @@ On the other hand, striving for quality code—maintaining personal control, rea
 
 So, why not maintain our current approach while also try bringing AI-driven development under our wing?
 
+### Repository
+
 We could continue managing the main CorixTH repository in our familiar style, while simultaneously providing a second, AI-friendly CorixTH repository. This would be far better than ignoring the AI ​​movement—which would only lead to a fragmented CorixTH and "CorsixTH AI" ecosystem, evolving uncontrollably on its own.
 
 Code from the main project would always flow upstream into the AI ​​project, while code from the AI ​​project would only be merged back into the main repository after passing a rigorous review process. In fact, we are already doing something like this right now. The "old guard" stays happy, the AI-focused coders happy too—and it all happens under our guidance. Our community would then include both the veterans and the AI ​​developers, rather than just the veterans.
