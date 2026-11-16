@@ -21,17 +21,17 @@ It starts to look like an exclusive club for the chosen few—an elite circle of
 
 To truly understand what that feels like, we’d have to be the one standing outside the gates. But since we’re on the inside, how could we possibly sense it? We can’t.
 
-**Thirdly**, what if we look toward the future—say, 10 or 20 years from now? I don’t know what will become of this project, but I have a feeling that, as "old-school" programmers, we will eventually lose our relevance—specifically in our capacity as directly writers of code. Yes, our knowledge will remain valuable. However, I am not sure we will continue writing code by hand to the same extent. Those who stop writing code manually—letting AI handle it instead—will pull ahead. The ones who get ahead will be more as AI ​​operators and managers. Meanwhile, those who persist in writing code only by hand will be left behind. Instead, "old-school" programmers will be useful as high-level project architects rather than mere coders. This knowledge and experience will stay with us forever.
+**Thirdly**, what if we look toward the future—say, 10 or 20 years from now? I don’t know what will become of this project, but I have a feeling that, as manually written code we will eventually lose relevance. I am not sure we will continue writing code by hand to the same extent. Those who leaning towards letting AI handle writing code instead—will pull ahead. The ones who get ahead will be more as AI ​​operators and managers. Does the future really lie in this direction?
 
-Here is how I see it: the future is already arriving. It’s already here—knocking at the door. Everything is changing very rapidly. If we try to avoid all of this, we might eventually find that we’ve become completely alienated from the present.
+I think that future is already arriving. It’s already here—knocking at the door. Everything is changing very rapidly. If we try to avoid all of this, we might eventually find that we’ve become completely alienated from the real.
 
-On the other hand, striving for high-quality code—maintaining personal control, reading and understanding every single line—is part of our way of life, our "old-school" ethos. It wouldn't be right to force ourselves to abandon that just to follow new trends. We want to keep living this way, and that desire deserves respect.
+On the other hand, striving for quality code—maintaining personal control, reading and understanding every single line—is part of our way of life, our "old-school" ethos. It wouldn't be right to force ourselves to abandon that just to follow new trends. We want to keep living this way, and that desire deserves respect.
 
 So, why not maintain our current approach while also try bringing AI-driven development under our wing?
 
-We could continue managing the main CorixTH repository in our familiar style, while simultaneously providing a second, AI-friendly CorixTH repository. This would be far better than ignoring the AI ​​movement—which would only lead to a fragmented "CorsixTH AI" ecosystem, evolving uncontrollably on its own.
+We could continue managing the main CorixTH repository in our familiar style, while simultaneously providing a second, AI-friendly CorixTH repository. This would be far better than ignoring the AI ​​movement—which would only lead to a fragmented CorixTH and "CorsixTH AI" ecosystem, evolving uncontrollably on its own.
 
-Code from the main project would always flow upstream into the AI ​​project, while code from the AI ​​project would only be merged back into the main repository after passing a rigorous review process. The "old guard" stays happy, the AI-focused coders happy too—and it all happens under our guidance. Our community would then include both the veterans and the AI ​​developers, rather than just the veterans.
+Code from the main project would always flow upstream into the AI ​​project, while code from the AI ​​project would only be merged back into the main repository after passing a rigorous review process. In fact, we are already doing something like this right now. The "old guard" stays happy, the AI-focused coders happy too—and it all happens under our guidance. Our community would then include both the veterans and the AI ​​developers, rather than just the veterans.
 
 What would be a wise decision for a well-balanced, modern project?
 
