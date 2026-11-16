@@ -9,7 +9,9 @@ Yes, yes, I can already sense your indignation. I understand.
 
 Let me explain everything in more detail.
 
-But let’s consider this:
+### Introductory
+
+Let’s consider this:
 
 **Firstly**, we’ve always seemed to struggle with a lack of resources and manpower for the project. We have a list of "unimplemented features," and a large portion of that list has sat untouched for years—and will continue to sit there for many more if we just drift along and do not making decisions.
 
