@@ -54,3 +54,7 @@ Because, as things stand, I believe we aren’t really giving users any choice a
 
 In what aspects might I be wrong?
 
+It’s hard to say, for now, how exactly this should work down to the finest detail.
+But that’s not the real question: 
+**Are we interested in this or not—or will we simply do nothing and carry on just as before?**
+
