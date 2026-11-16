@@ -15,7 +15,7 @@ But let’s consider this:
 
 **Secondly**, a growing number of AI enthusiasts are now stepping forward—taking the initiative, showing up, offering ideas, and even submitting pull requests. This is an truly act of generosity on their part. Yet, we aren’t exactly eager to accept these help and contributions; in fact, we try to distance ourselves from such enthusiasts. And if they do try to contribute, we scrutinize their work with double the rigor, imposing even stricter requirements—all because, well, it’s AI! With a preconceived negative attitude toward AI.
 
-It’s a strange situation. We spent years waiting for help, and now that it’s finally arrived, we turn up our noses, dissatisfied with the quality. It’s a paradox.
+It’s a strange situation. We spent years waiting for help, and now that it’s finally arrived, we turn up our noses, dissatisfied with the quality. **It’s a paradox.**
 
 It starts to look like an exclusive club for the chosen few—an elite circle of "real" programmers who know how to write and read code. If someone doesn't write the code themselves—acting instead as an intermediary between AI and the project—they are made to feel alienated. There’s no warm welcome, no integration; they’re essentially indirectly told to "know their place".
 
