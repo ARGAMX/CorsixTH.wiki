@@ -52,7 +52,7 @@ Looks like then we would need releases for our main "veteran" repository, as wel
 
 4. Both repository offers its own version of the game. End users can choose for themselves: do they want a "higher-quality, more reliable, old-style" release with a more modest feature set, or an "AI-powered" release that includes all the features they’ve been waiting 15 years for—even if the codebase quality might not be quite as high? Let the users decide! We’re simply offering them the blue pill and the red pill. Win!
 
-Because, as things stand, I believe we aren’t really giving users any choice at all, will they get multiplayer or not. The outside world has no idea that multiplayer builds even exist. And they never will, unless we take some decisions here.
+Because, as things stand, I believe we currently aren’t really giving users any choice at all, will they get multiplayer or not. The outside world has no idea that multiplayer builds even exist. And they never will, unless we take some decisions here.
 
 5. AI-friendly releases—packed with new features and multiplayer—will trigger a surge in activity and attract new contributors for CorsixTH, bringing even more fans of the game into the Discord community. Win!
 
