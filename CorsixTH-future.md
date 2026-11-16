@@ -17,7 +17,7 @@ But let’s consider this:
 
 It’s a strange situation. We spent years waiting for help, and now that it’s finally arrived, we turn up our noses, dissatisfied with the quality. **It’s a paradox.**
 
-It starts to look like an exclusive club for the chosen few—an elite circle of "real" programmers who know how to write and read code. If someone doesn't write the code themselves—acting instead as an intermediary between AI and the project—they are made to feel alienated. There’s no warm welcome, no integration; they’re essentially indirectly told to "know their place".
+It starts to look like an exclusive club for the chosen few—an elite circle of "real" programmers who know how to write and read code. If someone doesn't write the code themselves—acting instead as an intermediary between AI and the project—they are made to feel alienated.
 
 To truly understand what that feels like, we’d have to be the one standing outside the gates. But since we’re on the inside, how could we possibly sense it? We can’t.
 
