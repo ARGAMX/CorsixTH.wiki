@@ -47,7 +47,7 @@ Looks like then we would need releases for our main "veteran" repository, as wel
 ### Outcome
 
 1. The "old school" crowd—can keep doing exactly what they’re doing. Win!
-2. The main upstream repository, with its strict rules and more carefully written code, remains unchanged. Win!
+2. The main upstream repository, with its strict rules and more carefully written code, continues to live the same life. Win!
 3. A new downstream repository for AI-assisted development, governed by its own set of rules, allows AI-focused programmers to participate fully in the project and exert an influence on the AI corresponding releases. Win!
 
 4. Both repository offers its own version of the game. End users can choose for themselves: do they want a "higher-quality, more reliable, old-style" release with a more modest feature set, or an "AI-powered" release that includes all the features they’ve been waiting 15 years for—even if the codebase quality might not be quite as high? Let the users decide! We’re simply offering them the blue pill and the red pill. Win!
